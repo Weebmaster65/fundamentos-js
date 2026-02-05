@@ -22,7 +22,7 @@ body{
     margin-left: auto;
     margin-right: auto;
     width: 95%;
-    max-width: 600px;
+    max-width: 1000px;
 }
 
 .btn{
@@ -57,4 +57,66 @@ body{
 .btn-success{
     color: black;
     background-color: #f4a261;
+}
+
+.logo
+{
+    display: block;
+    text-decoration: none;
+    font-size: 3rem;
+    text-align: center;
+    color:white;
+    padding: 0.5em;
+    background-color: #264653;
+
+}
+
+.card{
+    width: 300px;
+    background-color: #2a9d8f;
+    color: wheat;
+    overflow: hidden;
+    border-radius: 0.5em;
+
+}
+
+.card-img {
+    width: 100%;
+    transition: transform 0.5s ease-in-out; /* Smoothly transition the transform property over 0.5 seconds */
+}
+
+.card-body{
+    padding: 1em;
+}
+
+.card-body h5{
+    font-size: 1.5rem;
+    margin: 1em 0;
+    font-weight: 700;
+}
+
+.card-body p{
+    font-weight: 300;
+
+}
+
+.articulos{
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+}
+.card-img:hover {
+    animation: rotate-continuously 2s linear infinite;
+}
+
+@keyframes rotate-continuously {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
 }
